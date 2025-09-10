@@ -1,0 +1,65 @@
+<!-- <div style="padding:16px">
+  <h2>Temperature Excursions Form</h2>
+  <p>This is where the excursion entry form will go.</p>
+</div> -->
+<!-- TEMP: delete after verifying -->
+<div class="page">
+  <h2 class="title">Temperature Excursions</h2>
+
+  <div class="grid">
+    <button class="big" (click)="chooseCategory('receiving')">
+      Receiving or Return
+      <small>Type of excursion</small>
+    </button>
+
+    <button class="big" (click)="chooseCategory('warehouse')">
+      Warehouse
+      <small>Type of warehouse excursion</small>
+    </button>
+
+    <button class="big" (click)="chooseCategory('outbound')">
+      Outbound
+      <small>Type of outbound excursion</small>
+    </button>
+
+<!-- <button class="big back-button" (click)="backToDashboard()">
+  ← Back
+  <small>Return to dashboard</small>
+</button> -->
+ <!-- Back button moved here -->
+  <div class="back-container">
+    <button class="back-button" (click)="backToDashboard()">
+      ← Back
+      <small>Return to dashboard</small>
+    </button>
+  </div>
+</div>
+  <div class="drawer" *ngIf="selectedCategory">
+    <div class="drawer-header">
+      <strong>
+        {{ selectedCategory === 'receiving' ? 'Receiving / Return' :
+           selectedCategory === 'warehouse' ? 'Warehouse' : 'Outbound' }}
+      </strong>
+      <span class="hint">Choose a subtype</span>
+    </div>
+
+    <label class="field">
+      <span>Subtype</span>
+      <select [(ngModel)]="selectedSubtype">
+        <option [ngValue]="null" disabled>-- select --</option>
+        <option *ngFor="let opt of optionsForSelected" [ngValue]="opt">
+          {{ opt }}
+        </option>
+      </select>
+    </label>
+
+    <div class="actions">
+      <button class="secondary" (click)="selectedCategory = null; selectedSubtype = null">
+        Cancel
+      </button>
+      <button class="primary" [disabled]="!selectedSubtype" (click)="continue()">
+        Continue
+      </button>
+    </div>
+  </div>
+</div>

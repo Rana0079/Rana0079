@@ -1,0 +1,29 @@
+.page { 
+  max-width: 880px; 
+  margin: 24px auto; 
+  padding: 0 16px; 
+  position: relative;
+}
+
+/* Top-right placement */
+.back-container {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 12px;
+}
+
+/* Keep same button look */
+.back-button {
+  background: #e8f0ff;
+  color: #0b5fff;
+  border: 1px solid #bcd2ff;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.back-button small {
+  display: block;
+  color: #3c6df0;
+  margin-top: 2px;
+}
+.back-button:hover { background: #dfeaff; }

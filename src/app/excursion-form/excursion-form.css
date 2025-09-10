@@ -1,0 +1,56 @@
+.page { max-width: 880px; margin: 24px auto; padding: 0 16px; }
+.title { margin-bottom: 16px; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+button.big {
+  display: grid;
+  width: 100%;
+  padding: 16px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  background: #fafafa;
+  text-align: left;
+  cursor: pointer;
+}
+button.big:hover { background: #f3f3f3; }
+button.big small { color: #666; display: block; margin-top: 4px; }
+
+button.secondary { background: #fff; }
+button.primary {
+  background: #0b5fff; color: white; border: none; padding: 10px 16px; border-radius: 8px;
+}
+button.primary[disabled] { opacity: 0.6; cursor: not-allowed; }
+
+.drawer {
+  margin-top: 16px;
+  padding: 16px;
+  border: 1px solid #e5e5e5;
+  border-radius: 12px;
+  background: #fff;
+}
+.drawer-header { display: flex; gap: 12px; align-items: center; margin-bottom: 12px; }
+.hint { color: #666; }
+
+.field { display: grid; gap: 6px; margin-bottom: 12px; max-width: 420px; }
+.field select { padding: 8px; border-radius: 8px; border: 1px solid #ccc; }
+
+
+
+.back-button {
+  background: #e6f0ff;     /* light blue background */
+  color: #0b5fff;          /* darker blue text */
+  border: 1px solid #b3d1ff;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.back-button:hover {
+  background: #d6e9ff;
+}
+
